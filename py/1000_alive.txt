@@ -49,6 +49,7 @@ http://139.227.221.198:9901/iptv/live/1000.json?key=txipt
 http://153.0.171.163:9901/iptv/live/1000.json?key=txipt
 http://153.0.171.185:85/iptv/live/1000.json?key=txipt
 http://153.0.171.185:9901/iptv/live/1000.json?key=txipt
+http://175.0.71.18:8088/iptv/live/1000.json?key=txipt
 http://175.0.76.249:8088/iptv/live/1000.json?key=txipt
 http://182.207.218.62:999/iptv/live/1000.json?key=txipt
 http://183.10.180.112:202/iptv/live/1000.json?key=txipt
