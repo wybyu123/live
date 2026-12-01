@@ -337,3 +337,7 @@ http://111.53.200.17:9003/hls/27/index.m3u8
 http://111.53.200.17:9003/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="http://111.53.200.17:9003" tvg-logo="",黑龙江卫视
 http://111.53.200.17:9003/hls/32/index.m3u8
+#EXTINF:-1 tvg-name="55" group-title="http://111.53.200.17:9003" tvg-logo="",55
+http://111.53.200.17:9003/hls/55/index.m3u8
+#EXTINF:-1 tvg-name="56" group-title="http://111.53.200.17:9003" tvg-logo="",56
+http://111.53.200.17:9003/hls/56/index.m3u8
