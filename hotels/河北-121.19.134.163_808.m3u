@@ -54,7 +54,7 @@ http://121.19.134.163:808/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="保定新闻综合" group-title="121.19.134.163:808",保定新闻综合
 http://121.19.134.163:808/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="保定文化娱乐" group-title="121.19.134.163:808",保定文化娱乐
-http://121.19.134.163:808/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+http://121.19.134.163:808/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="涿州新闻" group-title="121.19.134.163:808",涿州新闻
 http://121.19.134.163:808/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视高清" group-title="121.19.134.163:808",北京卫视高清
