@@ -1,11 +1,16 @@
 {
     "storageSummary": {
-        "totalStoredCount": 635
+        "totalStoredCount": 667
     },
     "message": {
         "version": "1.1"
     },
     "storageData": [
+        {
+            "updateTime": "2026-12-23 06-06-29",
+            "resultCount": 90,
+            "savedCount": 90
+        },
         {
             "updateTime": "2026-12-22 18-06-50",
             "resultCount": 73,
@@ -70,14 +75,909 @@
             "updateTime": "2026-12-16 18-07-21",
             "resultCount": 0,
             "savedCount": 0
-        },
-        {
-            "updateTime": "2026-12-16 06-06-18",
-            "resultCount": 50,
-            "savedCount": 50
         }
     ],
     "results": [
+        {
+            "host": "123.116.222.201:9999",
+            "ip": "123.116.222.201",
+            "port": 9999,
+            "link": "http://123.116.222.201:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-23 05-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "123.116.195.155:9999",
+            "ip": "123.116.195.155",
+            "port": 9999,
+            "link": "http://123.116.195.155:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-23 04-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "219.145.59.166:8888",
+            "ip": "219.145.59.166",
+            "port": 8888,
+            "link": "http://219.145.59.166:8888",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-23 02-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "116.11.4.13:8181",
+            "ip": "116.11.4.13",
+            "port": 8181,
+            "link": "http://116.11.4.13:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-23 00-00-00",
+            "org": "Beihai"
+        },
+        {
+            "host": "110.72.58.126:8181",
+            "ip": "110.72.58.126",
+            "port": 8181,
+            "link": "http://110.72.58.126:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-23 00-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "183.239.248.218:8181",
+            "ip": "183.239.248.218",
+            "port": 8181,
+            "link": "http://183.239.248.218:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 21-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "116.9.34.111:8181",
+            "ip": "116.9.34.111",
+            "port": 8181,
+            "link": "http://116.9.34.111:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 18-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "111.4.82.49:8008",
+            "ip": "111.4.82.49",
+            "port": 8008,
+            "link": "http://111.4.82.49:8008",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 12-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "61.175.187.154:10000",
+            "ip": "61.175.187.154",
+            "port": 10000,
+            "link": "http://61.175.187.154:10000",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 10-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "110.72.66.191:8181",
+            "ip": "110.72.66.191",
+            "port": 8181,
+            "link": "http://110.72.66.191:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 07-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "112.27.5.218:9901",
+            "ip": "112.27.5.218",
+            "port": 9901,
+            "link": "http://112.27.5.218:9901",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 07-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "175.0.71.18:8088",
+            "ip": "175.0.71.18",
+            "port": 8088,
+            "link": "http://175.0.71.18:8088",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-22 04-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "110.72.80.62:8181",
+            "ip": "110.72.80.62",
+            "port": 8181,
+            "link": "http://110.72.80.62:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-21 06-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "221.221.137.78:8000",
+            "ip": "221.221.137.78",
+            "port": 8000,
+            "link": "http://221.221.137.78:8000",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-21 05-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "221.232.198.70:7777",
+            "ip": "221.232.198.70",
+            "port": 7777,
+            "link": "http://221.232.198.70:7777",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-20 17-00-00",
+            "org": "CHINATELECOM Hubei province Wuhan 5G network"
+        },
+        {
+            "host": "221.232.198.25:7777",
+            "ip": "221.232.198.25",
+            "port": 7777,
+            "link": "http://221.232.198.25:7777",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-20 16-00-00",
+            "org": "CHINATELECOM Hubei province Wuhan 5G network"
+        },
+        {
+            "host": "59.175.10.132:7777",
+            "ip": "59.175.10.132",
+            "port": 7777,
+            "link": "http://59.175.10.132:7777",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-20 09-00-00",
+            "org": "CHINATELECOM Hubei province Wuhan 5G network"
+        },
+        {
+            "host": "221.221.137.78:9000",
+            "ip": "221.221.137.78",
+            "port": 9000,
+            "link": "http://221.221.137.78:9000",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-20 09-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "121.19.134.70:808",
+            "ip": "121.19.134.70",
+            "port": 808,
+            "link": "http://121.19.134.70:808",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-20 07-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "219.140.5.106:7777",
+            "ip": "219.140.5.106",
+            "port": 7777,
+            "link": "http://219.140.5.106:7777",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-19 11-00-00",
+            "org": "CHINATELECOM Hubei province Wuhan 5G network"
+        },
+        {
+            "host": "219.140.7.249:7777",
+            "ip": "219.140.7.249",
+            "port": 7777,
+            "link": "http://219.140.7.249:7777",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-19 10-00-00",
+            "org": "CHINATELECOM Hubei province Wuhan 5G network"
+        },
+        {
+            "host": "221.7.175.154:8445",
+            "ip": "221.7.175.154",
+            "port": 8445,
+            "link": "http://221.7.175.154:8445",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-19 08-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "49.234.31.101:7040",
+            "ip": "49.234.31.101",
+            "port": 7040,
+            "link": "http://49.234.31.101:7040",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-19 05-00-00",
+            "org": "Shenzhen Tencent Computer Systems Company Limited"
+        },
+        {
+            "host": "49.234.31.101:7011",
+            "ip": "49.234.31.101",
+            "port": 7011,
+            "link": "http://49.234.31.101:7011",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-19 04-00-00",
+            "org": "Shenzhen Tencent Computer Systems Company Limited"
+        },
+        {
+            "host": "120.253.150.222:60000",
+            "ip": "120.253.150.222",
+            "port": 60000,
+            "link": "http://120.253.150.222:60000",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-17 18-00-00",
+            "org": "Shanghai Mobile Communications Co.,Ltd."
+        },
+        {
+            "host": "124.90.45.52:9901",
+            "ip": "124.90.45.52",
+            "port": 9901,
+            "link": "http://124.90.45.52:9901",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-17 10-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "120.237.39.10:9901",
+            "ip": "120.237.39.10",
+            "port": 9901,
+            "link": "http://120.237.39.10:9901",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-16 21-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "222.169.85.8:9901",
+            "ip": "222.169.85.8",
+            "port": 9901,
+            "link": "http://222.169.85.8:9901",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-15 20-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "221.221.110.108:9999",
+            "ip": "221.221.110.108",
+            "port": 9999,
+            "link": "http://221.221.110.108:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-15 11-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "222.86.12.206:9999",
+            "ip": "222.86.12.206",
+            "port": 9999,
+            "link": "http://222.86.12.206:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-15 01-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "125.34.22.244:9999",
+            "ip": "125.34.22.244",
+            "port": 9999,
+            "link": "http://125.34.22.244:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 23-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "123.116.217.219:9999",
+            "ip": "123.116.217.219",
+            "port": 9999,
+            "link": "http://123.116.217.219:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 18-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "114.248.28.153:9999",
+            "ip": "114.248.28.153",
+            "port": 9999,
+            "link": "http://114.248.28.153:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 18-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "125.33.19.104:9999",
+            "ip": "125.33.19.104",
+            "port": 9999,
+            "link": "http://125.33.19.104:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 17-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "111.194.234.184:9999",
+            "ip": "111.194.234.184",
+            "port": 9999,
+            "link": "http://111.194.234.184:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 17-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "36.136.38.87:9901",
+            "ip": "36.136.38.87",
+            "port": 9901,
+            "link": "http://36.136.38.87:9901",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 16-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "111.194.239.61:9999",
+            "ip": "111.194.239.61",
+            "port": 9999,
+            "link": "http://111.194.239.61:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 14-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "111.194.224.11:9999",
+            "ip": "111.194.224.11",
+            "port": 9999,
+            "link": "http://111.194.224.11:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 14-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "123.120.13.113:9999",
+            "ip": "123.120.13.113",
+            "port": 9999,
+            "link": "http://123.120.13.113:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 11-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "114.252.252.173:9999",
+            "ip": "114.252.252.173",
+            "port": 9999,
+            "link": "http://114.252.252.173:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 11-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "222.128.50.144:9999",
+            "ip": "222.128.50.144",
+            "port": 9999,
+            "link": "http://222.128.50.144:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 09-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "111.194.37.51:9999",
+            "ip": "111.194.37.51",
+            "port": 9999,
+            "link": "http://111.194.37.51:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 06-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "114.252.252.117:9999",
+            "ip": "114.252.252.117",
+            "port": 9999,
+            "link": "http://114.252.252.117:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 05-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "114.252.242.39:9999",
+            "ip": "114.252.242.39",
+            "port": 9999,
+            "link": "http://114.252.242.39:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 05-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "114.246.171.139:9999",
+            "ip": "114.246.171.139",
+            "port": 9999,
+            "link": "http://114.246.171.139:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-14 00-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "114.248.31.105:9999",
+            "ip": "114.248.31.105",
+            "port": 9999,
+            "link": "http://114.248.31.105:9999",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-13 22-00-00",
+            "org": "China Unicom Beijing Province Network"
+        },
+        {
+            "host": "171.124.47.222:8899",
+            "ip": "171.124.47.222",
+            "port": 8899,
+            "link": "http://171.124.47.222:8899",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-13 22-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "111.59.24.227:8181",
+            "ip": "111.59.24.227",
+            "port": 8181,
+            "link": "http://111.59.24.227:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-13 01-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "110.72.70.86:8181",
+            "ip": "110.72.70.86",
+            "port": 8181,
+            "link": "http://110.72.70.86:8181",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-12 21-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "113.92.199.214:8883",
+            "ip": "113.92.199.214",
+            "port": 8883,
+            "link": "http://113.92.199.214:8883",
+            "source": "0",
+            "matchType": "txiptv",
+            "updateTime": "2026-12-12 18-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "www.hzdubai.com:8888",
+            "ip": "121.199.9.73",
+            "port": 8888,
+            "link": "http://www.hzdubai.com:8888",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-23 05-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "49.234.202.57:10000",
+            "ip": "49.234.202.57",
+            "port": 10000,
+            "link": "http://49.234.202.57:10000",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-23 04-00-00",
+            "org": "Shenzhen Tencent Computer Systems Company Limited"
+        },
+        {
+            "host": "218.88.163.225:5000",
+            "ip": "218.88.163.225",
+            "port": 5000,
+            "link": "http://218.88.163.225:5000",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-23 03-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "27.157.89.215:8090",
+            "ip": "27.157.89.215",
+            "port": 8090,
+            "link": "http://27.157.89.215:8090",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-23 01-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "222.90.142.13:9999",
+            "ip": "222.90.142.13",
+            "port": 9999,
+            "link": "http://222.90.142.13:9999",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 21-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "222.137.84.30:8081",
+            "ip": "222.137.84.30",
+            "port": 8081,
+            "link": "http://222.137.84.30:8081",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 21-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "47.104.102.192",
+            "ip": "47.104.102.192",
+            "port": 80,
+            "link": "http://47.104.102.192",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 20-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "61.53.80.229:808",
+            "ip": "61.53.80.229",
+            "port": 808,
+            "link": "http://61.53.80.229:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 17-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "itv.es521.cn:8280",
+            "ip": "47.109.181.197",
+            "port": 8280,
+            "link": "http://itv.es521.cn:8280",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 14-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "61.138.99.166:1080",
+            "ip": "61.138.99.166",
+            "port": 1080,
+            "link": "http://61.138.99.166:1080",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 14-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "itv1.es521.cn:88",
+            "ip": "47.109.181.197",
+            "port": 88,
+            "link": "http://itv1.es521.cn:88",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 14-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "1.70.16.107:808",
+            "ip": "1.70.16.107",
+            "port": 808,
+            "link": "http://1.70.16.107:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 13-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "www.es521.cn:89",
+            "ip": "211.149.143.188",
+            "port": 89,
+            "link": "http://www.es521.cn:89",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 11-00-00",
+            "org": "CHINANET SiChuan Telecom Internet Data Center"
+        },
+        {
+            "host": "iptv.es521.cn:88",
+            "ip": "211.149.143.188",
+            "port": 88,
+            "link": "http://iptv.es521.cn:88",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 11-00-00",
+            "org": "CHINANET SiChuan Telecom Internet Data Center"
+        },
+        {
+            "host": "113.64.147.180:8081",
+            "ip": "113.64.147.180",
+            "port": 8081,
+            "link": "http://113.64.147.180:8081",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 06-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "cssbyd.imwork.net:8082",
+            "ip": "220.168.77.153",
+            "port": 8082,
+            "link": "http://cssbyd.imwork.net:8082",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 06-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "14.153.254.65:8086",
+            "ip": "14.153.254.65",
+            "port": 8086,
+            "link": "http://14.153.254.65:8086",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 06-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "gmxw.7766.org:808",
+            "ip": "183.11.239.36",
+            "port": 808,
+            "link": "http://gmxw.7766.org:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 05-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "110.241.189.123:808",
+            "ip": "110.241.189.123",
+            "port": 808,
+            "link": "http://110.241.189.123:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 05-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "120.79.26.58",
+            "ip": "120.79.26.58",
+            "port": 80,
+            "link": "http://120.79.26.58",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 05-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "113.64.147.183:8081",
+            "ip": "113.64.147.183",
+            "port": 8081,
+            "link": "http://113.64.147.183:8081",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 05-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "120.79.17.250",
+            "ip": "120.79.17.250",
+            "port": 80,
+            "link": "http://120.79.17.250",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 05-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "47.99.164.242",
+            "ip": "47.99.164.242",
+            "port": 80,
+            "link": "http://47.99.164.242",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 04-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "101.75.215.35:8008",
+            "ip": "101.75.215.35",
+            "port": 8008,
+            "link": "http://101.75.215.35:8008",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 04-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "111.177.106.48:3000",
+            "ip": "111.177.106.48",
+            "port": 3000,
+            "link": "http://111.177.106.48:3000",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 04-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "183.7.17.100:8090",
+            "ip": "183.7.17.100",
+            "port": 8090,
+            "link": "http://183.7.17.100:8090",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 03-00-00",
+            "org": "CHINATELECOM Guangdong province Zhuhai 5G network"
+        },
+        {
+            "host": "39.165.125.190:808",
+            "ip": "39.165.125.190",
+            "port": 808,
+            "link": "http://39.165.125.190:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-22 03-00-00",
+            "org": "Henan Mobile Communications Co.,Ltd"
+        },
+        {
+            "host": "113.64.147.42:8089",
+            "ip": "113.64.147.42",
+            "port": 8089,
+            "link": "http://113.64.147.42:8089",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 23-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "113.64.147.56:8089",
+            "ip": "113.64.147.56",
+            "port": 8089,
+            "link": "http://113.64.147.56:8089",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 23-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "113.64.147.66:8089",
+            "ip": "113.64.147.66",
+            "port": 8089,
+            "link": "http://113.64.147.66:8089",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 23-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "110.72.85.118:808",
+            "ip": "110.72.85.118",
+            "port": 808,
+            "link": "http://110.72.85.118:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 23-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "42.57.193.162:8088",
+            "ip": "42.57.193.162",
+            "port": 8088,
+            "link": "http://42.57.193.162:8088",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 19-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "113.64.147.56:8081",
+            "ip": "113.64.147.56",
+            "port": 8081,
+            "link": "http://113.64.147.56:8081",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 18-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "8.138.7.223",
+            "ip": "8.138.7.223",
+            "port": 80,
+            "link": "http://8.138.7.223",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 18-00-00",
+            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
+        },
+        {
+            "host": "125.211.7.98:8083",
+            "ip": "125.211.7.98",
+            "port": 8083,
+            "link": "http://125.211.7.98:8083",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 14-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
+        {
+            "host": "113.64.147.66:8081",
+            "ip": "113.64.147.66",
+            "port": 8081,
+            "link": "http://113.64.147.66:8081",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 13-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "113.64.147.85:8081",
+            "ip": "113.64.147.85",
+            "port": 8081,
+            "link": "http://113.64.147.85:8081",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 13-00-00",
+            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
+        },
+        {
+            "host": "120.197.104.10:808",
+            "ip": "120.197.104.10",
+            "port": 808,
+            "link": "http://120.197.104.10:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 13-00-00",
+            "org": "China Mobile Communications Group Co., Ltd."
+        },
+        {
+            "host": "113.98.199.3:808",
+            "ip": "113.98.199.3",
+            "port": 808,
+            "link": "http://113.98.199.3:808",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 12-00-00",
+            "org": "Chinanet"
+        },
+        {
+            "host": "110.72.44.156:8084",
+            "ip": "110.72.44.156",
+            "port": 8084,
+            "link": "http://110.72.44.156:8084",
+            "source": "0",
+            "matchType": "zhgxtv",
+            "updateTime": "2026-12-21 12-00-00",
+            "org": "CHINA UNICOM China169 Backbone"
+        },
         {
             "host": "https://www.anhuihuomeng.com",
             "ip": "106.75.146.98",
@@ -808,416 +1708,6 @@
             "org": "CHINA UNICOM China169 Backbone"
         },
         {
-            "host": "221.221.137.78:8000",
-            "ip": "221.221.137.78",
-            "port": 8000,
-            "link": "http://221.221.137.78:8000",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-21 05-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "221.232.198.70:7777",
-            "ip": "221.232.198.70",
-            "port": 7777,
-            "link": "http://221.232.198.70:7777",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-20 17-00-00",
-            "org": "CHINATELECOM Hubei province Wuhan 5G network"
-        },
-        {
-            "host": "221.232.198.25:7777",
-            "ip": "221.232.198.25",
-            "port": 7777,
-            "link": "http://221.232.198.25:7777",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-20 16-00-00",
-            "org": "CHINATELECOM Hubei province Wuhan 5G network"
-        },
-        {
-            "host": "59.175.10.132:7777",
-            "ip": "59.175.10.132",
-            "port": 7777,
-            "link": "http://59.175.10.132:7777",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-20 09-00-00",
-            "org": "CHINATELECOM Hubei province Wuhan 5G network"
-        },
-        {
-            "host": "221.221.137.78:9000",
-            "ip": "221.221.137.78",
-            "port": 9000,
-            "link": "http://221.221.137.78:9000",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-20 09-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "121.19.134.70:808",
-            "ip": "121.19.134.70",
-            "port": 808,
-            "link": "http://121.19.134.70:808",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-20 07-00-00",
-            "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "219.140.5.106:7777",
-            "ip": "219.140.5.106",
-            "port": 7777,
-            "link": "http://219.140.5.106:7777",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-19 11-00-00",
-            "org": "CHINATELECOM Hubei province Wuhan 5G network"
-        },
-        {
-            "host": "219.140.7.249:7777",
-            "ip": "219.140.7.249",
-            "port": 7777,
-            "link": "http://219.140.7.249:7777",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-19 10-00-00",
-            "org": "CHINATELECOM Hubei province Wuhan 5G network"
-        },
-        {
-            "host": "221.7.175.154:8445",
-            "ip": "221.7.175.154",
-            "port": 8445,
-            "link": "http://221.7.175.154:8445",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-19 08-00-00",
-            "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "49.234.31.101:7040",
-            "ip": "49.234.31.101",
-            "port": 7040,
-            "link": "http://49.234.31.101:7040",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-19 05-00-00",
-            "org": "Shenzhen Tencent Computer Systems Company Limited"
-        },
-        {
-            "host": "49.234.31.101:7011",
-            "ip": "49.234.31.101",
-            "port": 7011,
-            "link": "http://49.234.31.101:7011",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-19 04-00-00",
-            "org": "Shenzhen Tencent Computer Systems Company Limited"
-        },
-        {
-            "host": "120.253.150.222:60000",
-            "ip": "120.253.150.222",
-            "port": 60000,
-            "link": "http://120.253.150.222:60000",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-17 18-00-00",
-            "org": "Shanghai Mobile Communications Co.,Ltd."
-        },
-        {
-            "host": "124.90.45.52:9901",
-            "ip": "124.90.45.52",
-            "port": 9901,
-            "link": "http://124.90.45.52:9901",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-17 10-00-00",
-            "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "61.175.187.154:10000",
-            "ip": "61.175.187.154",
-            "port": 10000,
-            "link": "http://61.175.187.154:10000",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-16 22-00-00",
-            "org": "Chinanet"
-        },
-        {
-            "host": "120.237.39.10:9901",
-            "ip": "120.237.39.10",
-            "port": 9901,
-            "link": "http://120.237.39.10:9901",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-16 21-00-00",
-            "org": "China Mobile Communications Group Co., Ltd."
-        },
-        {
-            "host": "222.169.85.8:9901",
-            "ip": "222.169.85.8",
-            "port": 9901,
-            "link": "http://222.169.85.8:9901",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-15 20-00-00",
-            "org": "Chinanet"
-        },
-        {
-            "host": "221.221.110.108:9999",
-            "ip": "221.221.110.108",
-            "port": 9999,
-            "link": "http://221.221.110.108:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-15 11-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "123.116.222.201:9999",
-            "ip": "123.116.222.201",
-            "port": 9999,
-            "link": "http://123.116.222.201:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-15 04-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "222.86.12.206:9999",
-            "ip": "222.86.12.206",
-            "port": 9999,
-            "link": "http://222.86.12.206:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-15 01-00-00",
-            "org": "Chinanet"
-        },
-        {
-            "host": "125.34.22.244:9999",
-            "ip": "125.34.22.244",
-            "port": 9999,
-            "link": "http://125.34.22.244:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 23-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "123.116.217.219:9999",
-            "ip": "123.116.217.219",
-            "port": 9999,
-            "link": "http://123.116.217.219:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 18-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "114.248.28.153:9999",
-            "ip": "114.248.28.153",
-            "port": 9999,
-            "link": "http://114.248.28.153:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 18-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "125.33.19.104:9999",
-            "ip": "125.33.19.104",
-            "port": 9999,
-            "link": "http://125.33.19.104:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 17-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "111.194.234.184:9999",
-            "ip": "111.194.234.184",
-            "port": 9999,
-            "link": "http://111.194.234.184:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 17-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "36.136.38.87:9901",
-            "ip": "36.136.38.87",
-            "port": 9901,
-            "link": "http://36.136.38.87:9901",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 16-00-00",
-            "org": "China Mobile Communications Group Co., Ltd."
-        },
-        {
-            "host": "111.194.239.61:9999",
-            "ip": "111.194.239.61",
-            "port": 9999,
-            "link": "http://111.194.239.61:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 14-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "111.194.224.11:9999",
-            "ip": "111.194.224.11",
-            "port": 9999,
-            "link": "http://111.194.224.11:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 14-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "123.120.13.113:9999",
-            "ip": "123.120.13.113",
-            "port": 9999,
-            "link": "http://123.120.13.113:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 11-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "114.252.252.173:9999",
-            "ip": "114.252.252.173",
-            "port": 9999,
-            "link": "http://114.252.252.173:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 11-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "222.128.50.144:9999",
-            "ip": "222.128.50.144",
-            "port": 9999,
-            "link": "http://222.128.50.144:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 09-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "111.194.37.51:9999",
-            "ip": "111.194.37.51",
-            "port": 9999,
-            "link": "http://111.194.37.51:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 06-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "114.252.252.117:9999",
-            "ip": "114.252.252.117",
-            "port": 9999,
-            "link": "http://114.252.252.117:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 05-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "114.252.242.39:9999",
-            "ip": "114.252.242.39",
-            "port": 9999,
-            "link": "http://114.252.242.39:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 05-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "114.246.171.139:9999",
-            "ip": "114.246.171.139",
-            "port": 9999,
-            "link": "http://114.246.171.139:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-14 00-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "114.248.31.105:9999",
-            "ip": "114.248.31.105",
-            "port": 9999,
-            "link": "http://114.248.31.105:9999",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-13 22-00-00",
-            "org": "China Unicom Beijing Province Network"
-        },
-        {
-            "host": "171.124.47.222:8899",
-            "ip": "171.124.47.222",
-            "port": 8899,
-            "link": "http://171.124.47.222:8899",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-13 22-00-00",
-            "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "175.0.71.18:8088",
-            "ip": "175.0.71.18",
-            "port": 8088,
-            "link": "http://175.0.71.18:8088",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-13 12-00-00",
-            "org": "Chinanet"
-        },
-        {
-            "host": "183.239.248.218:8181",
-            "ip": "183.239.248.218",
-            "port": 8181,
-            "link": "http://183.239.248.218:8181",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-13 06-00-00",
-            "org": "China Mobile Communications Group Co., Ltd."
-        },
-        {
-            "host": "111.59.24.227:8181",
-            "ip": "111.59.24.227",
-            "port": 8181,
-            "link": "http://111.59.24.227:8181",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-13 01-00-00",
-            "org": "China Mobile Communications Group Co., Ltd."
-        },
-        {
-            "host": "110.72.70.86:8181",
-            "ip": "110.72.70.86",
-            "port": 8181,
-            "link": "http://110.72.70.86:8181",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-12 21-00-00",
-            "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "113.92.199.214:8883",
-            "ip": "113.92.199.214",
-            "port": 8883,
-            "link": "http://113.92.199.214:8883",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-12 18-00-00",
-            "org": "Chinanet"
-        },
-        {
             "host": "110.72.52.175:8181",
             "ip": "110.72.52.175",
             "port": 8181,
@@ -1458,16 +1948,6 @@
             "org": "Chinanet"
         },
         {
-            "host": "110.72.80.62:8181",
-            "ip": "110.72.80.62",
-            "port": 8181,
-            "link": "http://110.72.80.62:8181",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-21 06-00-00",
-            "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
             "host": "180.142.80.196:8181",
             "ip": "180.142.80.196",
             "port": 8181,
@@ -1598,16 +2078,6 @@
             "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
         },
         {
-            "host": "113.64.147.42:8089",
-            "ip": "113.64.147.42",
-            "port": 8089,
-            "link": "http://113.64.147.42:8089",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-21 02-00-00",
-            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
-        },
-        {
             "host": "39.77.126.124:5000",
             "ip": "39.77.126.124",
             "port": 5000,
@@ -1616,16 +2086,6 @@
             "matchType": "zhgxtv",
             "updateTime": "2026-12-21 02-00-00",
             "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "113.64.147.66:8089",
-            "ip": "113.64.147.66",
-            "port": 8089,
-            "link": "http://113.64.147.66:8089",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-21 01-00-00",
-            "org": "CHINATELECOM Guangdong province Zhongshan 5G network"
         },
         {
             "host": "113.64.147.79:8089",
@@ -1726,36 +2186,6 @@
             "matchType": "zhgxtv",
             "updateTime": "2026-12-20 14-00-00",
             "org": "CHINATELECOM Hubei province Wuhan 5G network"
-        },
-        {
-            "host": "gmxw.7766.org:808",
-            "ip": "183.11.239.36",
-            "port": 808,
-            "link": "http://gmxw.7766.org:808",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-20 14-00-00",
-            "org": "Chinanet"
-        },
-        {
-            "host": "8.138.7.223",
-            "ip": "8.138.7.223",
-            "port": 80,
-            "link": "http://8.138.7.223",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-20 13-00-00",
-            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
-        },
-        {
-            "host": "218.88.163.225:5000",
-            "ip": "218.88.163.225",
-            "port": 5000,
-            "link": "http://218.88.163.225:5000",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-20 11-00-00",
-            "org": "Chinanet"
         },
         {
             "host": "58.241.57.196:5000",
@@ -2218,16 +2648,6 @@
             "org": "CHINA UNICOM China169 Backbone"
         },
         {
-            "host": "cssbyd.imwork.net:8082",
-            "ip": "220.168.77.153",
-            "port": 8082,
-            "link": "http://cssbyd.imwork.net:8082",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-20 02-00-00",
-            "org": "Chinanet"
-        },
-        {
             "host": "120.48.148.191:8888",
             "ip": "120.48.148.191",
             "port": 8888,
@@ -2236,16 +2656,6 @@
             "matchType": "zhgxtv",
             "updateTime": "2026-12-20 02-00-00",
             "org": "Beijing Baidu Netcom Science and Technology Co., Ltd."
-        },
-        {
-            "host": "211.149.143.188:89",
-            "ip": "211.149.143.188",
-            "port": 89,
-            "link": "http://211.149.143.188:89",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-20 01-00-00",
-            "org": "CHINANET SiChuan Telecom Internet Data Center"
         },
         {
             "host": "154.89.149.221:5000",
@@ -2787,16 +3197,6 @@
             "org": "China Unicom"
         },
         {
-            "host": "111.4.82.49:8008",
-            "ip": "111.4.82.49",
-            "port": 8008,
-            "link": "http://111.4.82.49:8008",
-            "source": "1",
-            "matchType": "txiptv",
-            "updateTime": "2026-10-01 01-22-00",
-            "org": "China Mobile"
-        },
-        {
             "host": "124.165.111.56:8899",
             "ip": "124.165.111.56",
             "port": 8899,
@@ -3107,16 +3507,6 @@
             "org": "China Mobile"
         },
         {
-            "host": "219.145.59.166:8888",
-            "ip": "219.145.59.166",
-            "port": 8888,
-            "link": "http://219.145.59.166:8888",
-            "source": "0",
-            "matchType": "txiptv",
-            "updateTime": "2026-12-10 18-00-00",
-            "org": "Chinanet"
-        },
-        {
             "host": "113.218.186.137:9002",
             "ip": "113.218.186.137",
             "port": 9002,
@@ -3355,16 +3745,6 @@
             "matchType": "zhgxtv",
             "updateTime": "2026-12-17 23-00-00",
             "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "211.149.143.188:88",
-            "ip": "211.149.143.188",
-            "port": 88,
-            "link": "http://211.149.143.188:88",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-17 21-00-00",
-            "org": "CHINANET SiChuan Telecom Internet Data Center"
         },
         {
             "host": "182.112.249.76:808",
@@ -3817,16 +4197,6 @@
             "org": "CHINA UNICOM China169 Backbone"
         },
         {
-            "host": "49.234.202.57:10000",
-            "ip": "49.234.202.57",
-            "port": 10000,
-            "link": "http://49.234.202.57:10000",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-15 21-00-00",
-            "org": "Shenzhen Tencent Computer Systems Company Limited"
-        },
-        {
             "host": "60.4.229.220:809",
             "ip": "60.4.229.220",
             "port": 809,
@@ -3937,16 +4307,6 @@
             "org": "Chinanet"
         },
         {
-            "host": "hzdubai.com:8888",
-            "ip": "121.199.9.73",
-            "port": 8888,
-            "link": "http://hzdubai.com:8888",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-14 03-00-00",
-            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
-        },
-        {
             "host": "111.61.236.247:9081",
             "ip": "111.61.236.247",
             "port": 9081,
@@ -3965,36 +4325,6 @@
             "matchType": "zhgxtv",
             "updateTime": "2026-12-13 21-00-00",
             "org": "CHINA UNICOM China169 Backbone"
-        },
-        {
-            "host": "47.99.164.242",
-            "ip": "47.99.164.242",
-            "port": 80,
-            "link": "http://47.99.164.242",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-13 21-00-00",
-            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
-        },
-        {
-            "host": "47.104.102.192",
-            "ip": "47.104.102.192",
-            "port": 80,
-            "link": "http://47.104.102.192",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-13 18-00-00",
-            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
-        },
-        {
-            "host": "120.79.17.250",
-            "ip": "120.79.17.250",
-            "port": 80,
-            "link": "http://120.79.17.250",
-            "source": "0",
-            "matchType": "zhgxtv",
-            "updateTime": "2026-12-13 17-00-00",
-            "org": "Hangzhou Alibaba Advertising Co.,Ltd."
         },
         {
             "host": "110.72.25.255:8082",
@@ -4891,16 +5221,6 @@
             "ip": "119.39.9.8",
             "port": 9901,
             "link": "http://119.39.9.8:9901",
-            "source": "1",
-            "org": "Unknown",
-            "updateTime": "2026-12-22 05-37-49",
-            "matchType": "txiptv"
-        },
-        {
-            "host": "112.27.5.218:9901",
-            "ip": "112.27.5.218",
-            "port": 9901,
-            "link": "http://112.27.5.218:9901",
             "source": "1",
             "org": "Unknown",
             "updateTime": "2026-12-22 05-37-49",
