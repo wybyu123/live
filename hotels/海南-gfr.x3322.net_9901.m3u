@@ -129,7 +129,7 @@ http://gfr.x3322.net:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 http://gfr.x3322.net:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV16奥林匹克" group-title="gfr.x3322.net:9901",CCTV16奥林匹克
 http://gfr.x3322.net:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="卡酷动漫" group-title="gfr.x3322.net:9901",卡酷动漫
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="gfr.x3322.net:9901",卡酷少儿
 http://gfr.x3322.net:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="gfr.x3322.net:9901",金鹰卡通
 http://gfr.x3322.net:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
