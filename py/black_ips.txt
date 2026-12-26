@@ -1507,4 +1507,5 @@ www.wujunye.cn:5000
 x.streamablecloud.com
 xhyx.gz.cn:1698
 yletvworld.akamaized.net
+zh.sqitv.com:888
 zmgd.zyrnet.com:8888
