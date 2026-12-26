@@ -1096,6 +1096,7 @@
 218.1.145.66:5000
 218.1.211.2:5000
 218.206.193.218:8888
+218.28.123.194:6600
 218.57.171.83:882
 218.57.5.195:5000
 218.67.34.174:8090
@@ -1195,6 +1196,7 @@
 27.41.245.32:801
 27.41.248.206:1080
 27.41.249.30:808
+27.41.249.61:808
 27.41.250.234:1080
 27.46.125.125:800
 27.46.125.24:800
@@ -1405,6 +1407,7 @@ channel01-onlymex.akamaized.net
 cssbyd.imwork.net:8082
 daiconnect.com
 endour.net
+es521.cn:88
 es521.cn:89
 feiyuegang.ufycb.com:808
 gd.wsd.gd.cn:1698
@@ -1421,6 +1424,7 @@ hmfs.f3322.net:3388
 hrhls.akamaized.net
 hzdubai.com:8888
 intelincloud01.com.ar
+iptv.es521.cn:88
 itv.es521.cn:8280
 itv1.es521.cn:88
 jxtiger.cn:5000
